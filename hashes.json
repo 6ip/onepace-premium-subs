@@ -1116,7 +1116,7 @@
     "main/24 Post War/07/postwar 07 es.ass": "746d53ab74dd090a6f001b5e34ba379fbc81792b",
     "main/24 Post War/07/postwar 07 fr.ass": "d13a4cf354fc9745f530e8d456ec5f1bbfd2e5f6",
     "main/24 Post War/08/postwar 08 ar.ass": "0db61e6c2c9d6244274bd899eef5941db1484658",
-    "main/24 Post War/08/postwar 08 en.ass": "ff92eb76f61851bcb194be1158af997076b5b199",
+    "main/24 Post War/08/postwar 08 en.ass": "9c25297467a15adff33f6f3e879b43898e39cc85",
     "main/24 Post War/08/postwar 08 es.ass": "0da05860a46863b2d16bb44f955f8678a7c08176",
     "main/24 Post War/08/postwar 08 fr.ass": "2222b0fc2a32aff28749208171784cca2e0fc843",
     "main/25 Return to Sabaody/01/rts 01 ar.ass": "7a6328935b679a93fb88f3d7dfc416f4d97363b8",
@@ -3419,7 +3419,7 @@
     "main/08 Reverse Mountain/01/reversemountain 01 ja.ass": "ee573a2c0fe2bf67732172c9ac9c670d863f3d08",
     "main/08 Reverse Mountain/02/reversemountain 02 extended ja.ass": "59f23040c2b0a00da4111a88281bda334ff43c7c",
     "main/08 Reverse Mountain/02/reversemountain 02 ja.ass": "39d0bb0fcfe25eeb29d9b4e9e0d5cf9a8ef7b8a3",
-    "main/26 Fishman Island/04/fi 04 en.ass": "3897dc67d15bbbe6fd505d418471a16a49863350",
+    "main/26 Fishman Island/04/fi 04 en.ass": "1d4e60c24e7ec181a6f9f892b98c6597c1060ebc",
     "main/32 Wano/16/wano 16 de.ass": "8852424235a0b9c271ebda95430315288c1b7494",
     "main/26 Fishman Island/04/fi 04 en dub.ass": "37e02ff8b6adb5c79c1ba7d230d79115ebca6d14",
     "main/32 Wano/17/wano 17 de.ass": "58adb274c850eaa8339e86aba51bcacd29c3fb05",
@@ -3459,5 +3459,7 @@
     "main/33 Egghead/21/egghead 21 extended en cc.ass": "9e8f08cc73303082f01319c38aa3e2b284ef77e9",
     "main/33 Egghead/21/egghead 21 extended en dub.ass": "873c0b467b011bf1eaec61fe8d621cad80378c53",
     "main/12 Alabasta/03/alabasta 03 pt-BR.ass": "989be04329cb1a32d5e77e2cf1ce310ccaefa578",
-    "_converter_version": 2
+    "_converter_version": 2,
+    "main/26 Fishman Island/04/fi 04 de.ass": "5f0f12359b426fbb6c982fcf41894a122d361346",
+    "main/26 Fishman Island/04/fi 04 ja.ass": "a9c8c6d4dd44dcb8c28967dff6d1c53cdbb95762"
 }
