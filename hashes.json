@@ -3420,9 +3420,9 @@
     "main/08 Reverse Mountain/02/reversemountain 02 extended ja.ass": "59f23040c2b0a00da4111a88281bda334ff43c7c",
     "main/08 Reverse Mountain/02/reversemountain 02 ja.ass": "39d0bb0fcfe25eeb29d9b4e9e0d5cf9a8ef7b8a3",
     "main/26 Fishman Island/04/fi 04 en.ass": "ac07a17f681c8bdcd8b8103e0c4f56cefc83d28d",
-    "main/32 Wano/16/wano 16 de.ass": "8852424235a0b9c271ebda95430315288c1b7494",
+    "main/32 Wano/16/wano 16 de.ass": "bc6f36f56cd57e01a145052c20b78b9d99e9aa59",
     "main/26 Fishman Island/04/fi 04 en dub.ass": "37e02ff8b6adb5c79c1ba7d230d79115ebca6d14",
-    "main/32 Wano/17/wano 17 de.ass": "58adb274c850eaa8339e86aba51bcacd29c3fb05",
+    "main/32 Wano/17/wano 17 de.ass": "1d15b140161725083e2d5d3bb6024e97ffb16085",
     "main/00 Cover Stories and Specials/01/The Adventures of Buggy's Crew pl vo.ass": "4443ee09eb425a7cd30ce09bf93bbf966fd15dc8",
     "main/02 Orange Town/01/orangetown 01 pl vo.ass": "cd72bea74d6b21b5a503c16db2698a91da60a410",
     "main/02 Orange Town/02/orangetown 02 pl vo.ass": "fbfbd1a65baf7807c202f0850f66f0d1bca023f5",
@@ -3461,7 +3461,6 @@
     "main/12 Alabasta/03/alabasta 03 pt-BR.ass": "989be04329cb1a32d5e77e2cf1ce310ccaefa578",
     "main/26 Fishman Island/04/fi 04 de.ass": "36b50c498dee763794e53c63b0f0a157b7634199",
     "main/26 Fishman Island/04/fi 04 ja.ass": "a9c8c6d4dd44dcb8c28967dff6d1c53cdbb95762",
-    "_converter_version": 2,
     "main/16 Water Seven/01/waterseven 01 tr.ass": "db1390b69dcee560abbf5d4db9e2f965ed8f06d7",
     "main/16 Water Seven/02/waterseven 02 tr.ass": "2e5223faddf36c2a275ddbba04fc34699a65adb2",
     "main/16 Water Seven/03/waterseven 03 tr.ass": "7ccc7c508a31c574eee01845a7ec25605b8ed5ca",
@@ -3481,5 +3480,6 @@
     "main/16 Water Seven/17/waterseven 17 tr.ass": "2caebe354577fd12beb24864ef110d47e265dfb9",
     "main/16 Water Seven/18/waterseven 18 tr.ass": "ad4029a86e0dcb57b2d7e196f5c7dc213c728c58",
     "main/16 Water Seven/19/waterseven 19 tr.ass": "d434584c97976d2ac4bd8d3374047f28ef64c542",
-    "main/16 Water Seven/20/waterseven 20 tr.ass": "11f5481ab128a4d2455e8773eb6a619284252528"
+    "main/16 Water Seven/20/waterseven 20 tr.ass": "11f5481ab128a4d2455e8773eb6a619284252528",
+    "_converter_version": 2
 }
