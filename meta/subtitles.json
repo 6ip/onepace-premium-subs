@@ -3927,6 +3927,11 @@
             "lang": "ita"
         },
         {
+            "id": "LI_1_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/01/LI_1_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "LI_1_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/01/LI_1_ru.vtt",
             "lang": "rus"
@@ -3997,6 +4002,11 @@
             "id": "LI_2_it",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/02/LI_2_it.vtt",
             "lang": "ita"
+        },
+        {
+            "id": "LI_2_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/02/LI_2_ja.vtt",
+            "lang": "jpn"
         },
         {
             "id": "LI_2_ru",
@@ -4071,6 +4081,11 @@
             "lang": "ita"
         },
         {
+            "id": "LI_3_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/03/LI_3_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "LI_3_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/03/LI_3_ru.vtt",
             "lang": "rus"
@@ -4143,6 +4158,11 @@
             "lang": "ita"
         },
         {
+            "id": "LI_4_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/04/LI_4_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "LI_4_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/04/LI_4_ru.vtt",
             "lang": "rus"
@@ -4201,6 +4221,11 @@
             "id": "LI_5_it",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/05/LI_5_it.vtt",
             "lang": "ita"
+        },
+        {
+            "id": "LI_5_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/10%20Little%20Garden/05/LI_5_ja.vtt",
+            "lang": "jpn"
         },
         {
             "id": "LI_5_ru",
@@ -7599,11 +7624,6 @@
             "lang": "rus"
         },
         {
-            "id": "SK_25_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/14%20Skypiea/25/SK_25_es.vtt",
-            "lang": "spa"
-        },
-        {
             "id": "SK_25_alternate_es-419",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/14%20Skypiea/25/SK_25_alternate_es-419.vtt",
             "lang": "spa",
@@ -7614,12 +7634,6 @@
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/14%20Skypiea/25/SK_25_es-419.vtt",
             "lang": "spa",
             "label": "Spanish (Latin America)"
-        },
-        {
-            "id": "SK_25_alternate_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/14%20Skypiea/25/SK_25_alternate_es.vtt",
-            "lang": "spa",
-            "label": "Spanish (ALT)"
         },
         {
             "id": "SK_25_tr",
