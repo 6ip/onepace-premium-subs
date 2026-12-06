@@ -3603,6 +3603,54 @@
             "label": "Turkish (EXT)"
         }
     ],
+    "LO_1.5": [
+        {
+            "id": "LO_1.5_en",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_en.vtt",
+            "lang": "eng"
+        },
+        {
+            "id": "LO_1.5_fi",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_fi.vtt",
+            "lang": "fin"
+        },
+        {
+            "id": "LO_1.5_fr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_fr.vtt",
+            "lang": "fre"
+        },
+        {
+            "id": "LO_1.5_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_de.vtt",
+            "lang": "ger"
+        },
+        {
+            "id": "LO_1.5_it",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_it.vtt",
+            "lang": "ita"
+        },
+        {
+            "id": "LO_1.5_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_ja.vtt",
+            "lang": "jpn"
+        },
+        {
+            "id": "LO_1.5_ru",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_ru.vtt",
+            "lang": "rus"
+        },
+        {
+            "id": "LO_1.5_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
+        },
+        {
+            "id": "LO_1.5_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01.5/LO_1.5_tr.vtt",
+            "lang": "tur"
+        }
+    ],
     "LO_1": [
         {
             "id": "LO_1_en",
@@ -3610,14 +3658,134 @@
             "lang": "eng"
         },
         {
+            "id": "LO_1_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "LO_1_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
+        },
+        {
+            "id": "LO_1_extended_en",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_en.vtt",
+            "lang": "eng",
+            "label": "English (EXT)"
+        },
+        {
+            "id": "LO_1_extended_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (EXT, DUB)"
+        },
+        {
+            "id": "LO_1_extended_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (EXT, CC)"
+        },
+        {
+            "id": "LO_1_fi",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_fi.vtt",
+            "lang": "fin"
+        },
+        {
+            "id": "LO_1_extended_fi",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_fi.vtt",
+            "lang": "fin",
+            "label": "Finnish (EXT)"
+        },
+        {
             "id": "LO_1_fr",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_fr.vtt",
             "lang": "fre"
         },
         {
+            "id": "LO_1_extended_fr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_fr.vtt",
+            "lang": "fre",
+            "label": "French (EXT)"
+        },
+        {
+            "id": "LO_1_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_de.vtt",
+            "lang": "ger"
+        },
+        {
+            "id": "LO_1_extended_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_de.vtt",
+            "lang": "ger",
+            "label": "German (EXT)"
+        },
+        {
+            "id": "LO_1_it",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_it.vtt",
+            "lang": "ita"
+        },
+        {
+            "id": "LO_1_extended_it",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_it.vtt",
+            "lang": "ita",
+            "label": "Italian (EXT)"
+        },
+        {
+            "id": "LO_1_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_ja.vtt",
+            "lang": "jpn"
+        },
+        {
+            "id": "LO_1_extended_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_ja.vtt",
+            "lang": "jpn",
+            "label": "Japanese (EXT)"
+        },
+        {
+            "id": "LO_1_pt-br",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_pt-br.vtt",
+            "lang": "por",
+            "label": "Portuguese (Brazil)"
+        },
+        {
+            "id": "LO_1_ru",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_ru.vtt",
+            "lang": "rus"
+        },
+        {
+            "id": "LO_1_extended_ru",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_ru.vtt",
+            "lang": "rus",
+            "label": "Russian (EXT)"
+        },
+        {
             "id": "LO_1_es",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_es.vtt",
             "lang": "spa"
+        },
+        {
+            "id": "LO_1_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
+        },
+        {
+            "id": "LO_1_extended_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (EXT, Latin America)"
+        },
+        {
+            "id": "LO_1_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_tr.vtt",
+            "lang": "tur"
+        },
+        {
+            "id": "LO_1_extended_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/01/LO_1_extended_tr.vtt",
+            "lang": "tur",
+            "label": "Turkish (EXT)"
         }
     ],
     "LO_2": [
@@ -3627,14 +3795,62 @@
             "lang": "eng"
         },
         {
+            "id": "LO_2_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "LO_2_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
+        },
+        {
+            "id": "LO_2_fi",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_fi.vtt",
+            "lang": "fin"
+        },
+        {
             "id": "LO_2_fr",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_fr.vtt",
             "lang": "fre"
         },
         {
+            "id": "LO_2_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_de.vtt",
+            "lang": "ger"
+        },
+        {
+            "id": "LO_2_it",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_it.vtt",
+            "lang": "ita"
+        },
+        {
+            "id": "LO_2_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_ja.vtt",
+            "lang": "jpn"
+        },
+        {
+            "id": "LO_2_ru",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_ru.vtt",
+            "lang": "rus"
+        },
+        {
             "id": "LO_2_es",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_es.vtt",
             "lang": "spa"
+        },
+        {
+            "id": "LO_2_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
+        },
+        {
+            "id": "LO_2_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/02/LO_2_tr.vtt",
+            "lang": "tur"
         }
     ],
     "LO_3": [
@@ -3644,14 +3860,62 @@
             "lang": "eng"
         },
         {
+            "id": "LO_3_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "LO_3_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
+        },
+        {
+            "id": "LO_3_fi",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_fi.vtt",
+            "lang": "fin"
+        },
+        {
             "id": "LO_3_fr",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_fr.vtt",
             "lang": "fre"
         },
         {
+            "id": "LO_3_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_de.vtt",
+            "lang": "ger"
+        },
+        {
+            "id": "LO_3_it",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_it.vtt",
+            "lang": "ita"
+        },
+        {
+            "id": "LO_3_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_ja.vtt",
+            "lang": "jpn"
+        },
+        {
+            "id": "LO_3_ru",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_ru.vtt",
+            "lang": "rus"
+        },
+        {
             "id": "LO_3_es",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_es.vtt",
             "lang": "spa"
+        },
+        {
+            "id": "LO_3_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
+        },
+        {
+            "id": "LO_3_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/07%20Loguetown/03/LO_3_tr.vtt",
+            "lang": "tur"
         }
     ],
     "RM_1": [
@@ -4256,6 +4520,18 @@
             "lang": "eng"
         },
         {
+            "id": "DI_1_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/01/DI_1_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_1_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/01/DI_1_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
+        },
+        {
             "id": "DI_1_fr",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/01/DI_1_fr.vtt",
             "lang": "fre"
@@ -4271,14 +4547,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_1_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/01/DI_1_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_1_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/01/DI_1_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_1_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/01/DI_1_es.vtt",
-            "lang": "spa"
+            "id": "DI_1_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/01/DI_1_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_1_tr",
@@ -4291,6 +4573,18 @@
             "id": "DI_2_en",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/02/DI_2_en.vtt",
             "lang": "eng"
+        },
+        {
+            "id": "DI_2_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/02/DI_2_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_2_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/02/DI_2_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
         },
         {
             "id": "DI_2_fr",
@@ -4308,14 +4602,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_2_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/02/DI_2_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_2_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/02/DI_2_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_2_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/02/DI_2_es.vtt",
-            "lang": "spa"
+            "id": "DI_2_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/02/DI_2_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_2_tr",
@@ -4328,6 +4628,18 @@
             "id": "DI_3_en",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/03/DI_3_en.vtt",
             "lang": "eng"
+        },
+        {
+            "id": "DI_3_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/03/DI_3_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_3_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/03/DI_3_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
         },
         {
             "id": "DI_3_fr",
@@ -4345,14 +4657,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_3_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/03/DI_3_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_3_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/03/DI_3_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_3_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/03/DI_3_es.vtt",
-            "lang": "spa"
+            "id": "DI_3_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/03/DI_3_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_3_tr",
@@ -4365,6 +4683,18 @@
             "id": "DI_4_en",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/04/DI_4_en.vtt",
             "lang": "eng"
+        },
+        {
+            "id": "DI_4_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/04/DI_4_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_4_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/04/DI_4_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
         },
         {
             "id": "DI_4_fr",
@@ -4382,14 +4712,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_4_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/04/DI_4_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_4_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/04/DI_4_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_4_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/04/DI_4_es.vtt",
-            "lang": "spa"
+            "id": "DI_4_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/04/DI_4_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_4_tr",
@@ -4402,6 +4738,18 @@
             "id": "DI_5_en",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/05/DI_5_en.vtt",
             "lang": "eng"
+        },
+        {
+            "id": "DI_5_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/05/DI_5_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_5_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/05/DI_5_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
         },
         {
             "id": "DI_5_fr",
@@ -4419,14 +4767,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_5_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/05/DI_5_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_5_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/05/DI_5_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_5_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/05/DI_5_es.vtt",
-            "lang": "spa"
+            "id": "DI_5_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/05/DI_5_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_5_tr",
@@ -4439,6 +4793,18 @@
             "id": "DI_6_en",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/06/DI_6_en.vtt",
             "lang": "eng"
+        },
+        {
+            "id": "DI_6_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/06/DI_6_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_6_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/06/DI_6_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
         },
         {
             "id": "DI_6_fr",
@@ -4456,14 +4822,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_6_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/06/DI_6_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_6_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/06/DI_6_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_6_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/06/DI_6_es.vtt",
-            "lang": "spa"
+            "id": "DI_6_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/06/DI_6_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_6_tr",
@@ -4476,6 +4848,18 @@
             "id": "DI_7_en",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/07/DI_7_en.vtt",
             "lang": "eng"
+        },
+        {
+            "id": "DI_7_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/07/DI_7_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_7_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/07/DI_7_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
         },
         {
             "id": "DI_7_fr",
@@ -4493,14 +4877,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_7_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/07/DI_7_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_7_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/07/DI_7_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_7_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/07/DI_7_es.vtt",
-            "lang": "spa"
+            "id": "DI_7_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/07/DI_7_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_7_tr",
@@ -4513,6 +4903,18 @@
             "id": "DI_8_en",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/08/DI_8_en.vtt",
             "lang": "eng"
+        },
+        {
+            "id": "DI_8_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/08/DI_8_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "DI_8_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/08/DI_8_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
         },
         {
             "id": "DI_8_fr",
@@ -4530,14 +4932,20 @@
             "lang": "ita"
         },
         {
+            "id": "DI_8_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/08/DI_8_ja.vtt",
+            "lang": "jpn"
+        },
+        {
             "id": "DI_8_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/08/DI_8_ru.vtt",
             "lang": "rus"
         },
         {
-            "id": "DI_8_es",
-            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/08/DI_8_es.vtt",
-            "lang": "spa"
+            "id": "DI_8_es-419",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/11%20Drum%20Island/08/DI_8_es-419.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America)"
         },
         {
             "id": "DI_8_tr",
@@ -10632,6 +11040,24 @@
             "label": "English (CC)"
         },
         {
+            "id": "FI_1_en_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_en_2.vtt",
+            "lang": "eng",
+            "label": "English (2)"
+        },
+        {
+            "id": "FI_1_en_cc_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_en_cc_2.vtt",
+            "lang": "eng",
+            "label": "English (CC) (2)"
+        },
+        {
+            "id": "FI_1_en_dub_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_en_dub_2.vtt",
+            "lang": "eng",
+            "label": "English (DUB) (2)"
+        },
+        {
             "id": "FI_1_fi",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_fi.vtt",
             "lang": "fin"
@@ -10647,9 +11073,21 @@
             "lang": "ger"
         },
         {
+            "id": "FI_1_de_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_de_2.vtt",
+            "lang": "ger",
+            "label": "German (2)"
+        },
+        {
             "id": "FI_1_ja",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_ja.vtt",
             "lang": "jpn"
+        },
+        {
+            "id": "FI_1_ja_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_ja_2.vtt",
+            "lang": "jpn",
+            "label": "Japanese (2)"
         },
         {
             "id": "FI_1_pt-br",
@@ -10658,9 +11096,21 @@
             "label": "Portuguese (Brazil)"
         },
         {
+            "id": "FI_1_pt-br_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_pt-br_2.vtt",
+            "lang": "por",
+            "label": "Portuguese (Brazil) (2)"
+        },
+        {
             "id": "FI_1_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_ru.vtt",
             "lang": "rus"
+        },
+        {
+            "id": "FI_1_ru_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_ru_2.vtt",
+            "lang": "rus",
+            "label": "Russian (2)"
         },
         {
             "id": "FI_1_es",
@@ -10677,6 +11127,12 @@
             "id": "FI_1_tr",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_tr.vtt",
             "lang": "tur"
+        },
+        {
+            "id": "FI_1_tr_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/01/FI_1_tr_2.vtt",
+            "lang": "tur",
+            "label": "Turkish (2)"
         }
     ],
     "FI_2": [
@@ -10698,9 +11154,21 @@
             "label": "English (CC)"
         },
         {
+            "id": "FI_2_en_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_en_2.vtt",
+            "lang": "eng",
+            "label": "English (2)"
+        },
+        {
             "id": "FI_2_fi",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_fi.vtt",
             "lang": "fin"
+        },
+        {
+            "id": "FI_2_fi_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_fi_2.vtt",
+            "lang": "fin",
+            "label": "Finnish (2)"
         },
         {
             "id": "FI_2_fr",
@@ -10711,6 +11179,12 @@
             "id": "FI_2_de",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_de.vtt",
             "lang": "ger"
+        },
+        {
+            "id": "FI_2_de_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_de_2.vtt",
+            "lang": "ger",
+            "label": "German (2)"
         },
         {
             "id": "FI_2_ja",
@@ -10724,9 +11198,21 @@
             "label": "Portuguese (Brazil)"
         },
         {
+            "id": "FI_2_pt-br_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_pt-br_2.vtt",
+            "lang": "por",
+            "label": "Portuguese (Brazil) (2)"
+        },
+        {
             "id": "FI_2_ru",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_ru.vtt",
             "lang": "rus"
+        },
+        {
+            "id": "FI_2_ru_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_ru_2.vtt",
+            "lang": "rus",
+            "label": "Russian (2)"
         },
         {
             "id": "FI_2_es",
@@ -10740,9 +11226,21 @@
             "label": "Spanish (Latin America)"
         },
         {
+            "id": "FI_2_es-419_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_es-419_2.vtt",
+            "lang": "spa",
+            "label": "Spanish (Latin America) (2)"
+        },
+        {
             "id": "FI_2_tr",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_tr.vtt",
             "lang": "tur"
+        },
+        {
+            "id": "FI_2_tr_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/02/FI_2_tr_2.vtt",
+            "lang": "tur",
+            "label": "Turkish (2)"
         }
     ],
     "FI_3": [
@@ -10764,9 +11262,27 @@
             "label": "English (CC)"
         },
         {
+            "id": "FI_3_en_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_en_2.vtt",
+            "lang": "eng",
+            "label": "English (2)"
+        },
+        {
+            "id": "FI_3_en_dub_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_en_dub_2.vtt",
+            "lang": "eng",
+            "label": "English (DUB) (2)"
+        },
+        {
             "id": "FI_3_fi",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_fi.vtt",
             "lang": "fin"
+        },
+        {
+            "id": "FI_3_fi_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_fi_2.vtt",
+            "lang": "fin",
+            "label": "Finnish (2)"
         },
         {
             "id": "FI_3_fr",
@@ -10779,6 +11295,12 @@
             "lang": "ger"
         },
         {
+            "id": "FI_3_de_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_de_2.vtt",
+            "lang": "ger",
+            "label": "German (2)"
+        },
+        {
             "id": "FI_3_ja",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_ja.vtt",
             "lang": "jpn"
@@ -10788,6 +11310,12 @@
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_pt-br.vtt",
             "lang": "por",
             "label": "Portuguese (Brazil)"
+        },
+        {
+            "id": "FI_3_pt-br_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_pt-br_2.vtt",
+            "lang": "por",
+            "label": "Portuguese (Brazil) (2)"
         },
         {
             "id": "FI_3_es",
@@ -10804,6 +11332,12 @@
             "id": "FI_3_tr",
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_tr.vtt",
             "lang": "tur"
+        },
+        {
+            "id": "FI_3_tr_2",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/26%20Fishman%20Island/03/FI_3_tr_2.vtt",
+            "lang": "tur",
+            "label": "Turkish (2)"
         }
     ],
     "FI_4": [
@@ -16741,6 +17275,115 @@
             "lang": "tur"
         }
     ],
+    "WA_62": [
+        {
+            "id": "WA_62_en",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_en.vtt",
+            "lang": "eng"
+        },
+        {
+            "id": "WA_62_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "WA_62_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
+        },
+        {
+            "id": "WA_62_extended_en",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_extended_en.vtt",
+            "lang": "eng",
+            "label": "English (EXT)"
+        },
+        {
+            "id": "WA_62_extended_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_extended_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (EXT, DUB)"
+        },
+        {
+            "id": "WA_62_extended_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_extended_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (EXT, CC)"
+        },
+        {
+            "id": "WA_62_fr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_fr.vtt",
+            "lang": "fre"
+        },
+        {
+            "id": "WA_62_extended_fr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_extended_fr.vtt",
+            "lang": "fre",
+            "label": "French (EXT)"
+        },
+        {
+            "id": "WA_62_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_de.vtt",
+            "lang": "ger"
+        },
+        {
+            "id": "WA_62_extended_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_extended_de.vtt",
+            "lang": "ger",
+            "label": "German (EXT)"
+        },
+        {
+            "id": "WA_62_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_tr.vtt",
+            "lang": "tur"
+        },
+        {
+            "id": "WA_62_extended_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/62/WA_62_extended_tr.vtt",
+            "lang": "tur",
+            "label": "Turkish (EXT)"
+        }
+    ],
+    "WA_63": [
+        {
+            "id": "WA_63_en",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/63/WA_63_en.vtt",
+            "lang": "eng"
+        },
+        {
+            "id": "WA_63_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/63/WA_63_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "WA_63_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/63/WA_63_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
+        },
+        {
+            "id": "WA_63_fr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/63/WA_63_fr.vtt",
+            "lang": "fre"
+        },
+        {
+            "id": "WA_63_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/63/WA_63_de.vtt",
+            "lang": "ger"
+        },
+        {
+            "id": "WA_63_ja",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/63/WA_63_ja.vtt",
+            "lang": "jpn"
+        },
+        {
+            "id": "WA_63_tr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/32%20Wano/63/WA_63_tr.vtt",
+            "lang": "tur"
+        }
+    ],
     "EH_1": [
         {
             "id": "EH_1_ar",
@@ -17637,6 +18280,35 @@
             "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/33%20Egghead/21/EH_21_extended_de.vtt",
             "lang": "ger",
             "label": "German (EXT)"
+        }
+    ],
+    "EH_22": [
+        {
+            "id": "EH_22_en",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/33%20Egghead/22/EH_22_en.vtt",
+            "lang": "eng"
+        },
+        {
+            "id": "EH_22_en_dub",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/33%20Egghead/22/EH_22_en_dub.vtt",
+            "lang": "eng",
+            "label": "English (DUB)"
+        },
+        {
+            "id": "EH_22_en_cc",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/33%20Egghead/22/EH_22_en_cc.vtt",
+            "lang": "eng",
+            "label": "English (CC)"
+        },
+        {
+            "id": "EH_22_fr",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/33%20Egghead/22/EH_22_fr.vtt",
+            "lang": "fre"
+        },
+        {
+            "id": "EH_22_de",
+            "url": "https://6ip.github.io/onepace-premium-subs/meta/subs/33%20Egghead/22/EH_22_de.vtt",
+            "lang": "ger"
         }
     ],
     "AL_5": [
