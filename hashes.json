@@ -1974,9 +1974,9 @@
     "main/12 Alabasta/19/alabasta 19 it.ass": "dabfad0598f9383f121a9bf9663e9626ac763825",
     "main/12 Alabasta/20/alabasta 20 it.ass": "130e492ceec4673a59fc65d16c887444e2347380",
     "main/12 Alabasta/21/alabasta 21 it.ass": "159cd5b7d3603da57c7a8d5799cd6ca875442d8f",
-    "main/13 Jaya/07/jaya 07 it.ass": "efb0005d1e7b30121954aeaa578cfb7490a5ff48",
-    "main/13 Jaya/06/jaya 06 it.ass": "84bce7f092b2718f09b856e2045d6c17be7288e0",
-    "main/13 Jaya/08/jaya 08 it.ass": "dae065b36ba973b3d4c63992bc6d9ac37a146c4a",
+    "main/13 Jaya/07/jaya 07 it.ass": "42ea9eb462cffa20b2aaefc81da84f89d4695012",
+    "main/13 Jaya/06/jaya 06 it.ass": "fcdc7f72152695209e4560afbc74b0107bd09b9d",
+    "main/13 Jaya/08/jaya 08 it.ass": "8cb67311be0e9717934ba86018be7020f443a9a2",
     "main/14 Skypiea/09/skypiea 09 it.ass": "bd85289251ae5bca34f975d5633f9ad7d2b310a3",
     "main/16 Water Seven/02/waterseven 02 de.ass": "e9b94c416e72480942a200e0fc21cc930c24ebe1",
     "main/06 Arlong Park/08/arlongpark 08 He.ass": "d9fad1d53d57feddf9088e4f6010d34450d59cd1",
@@ -2118,9 +2118,9 @@
     "main/13 Jaya/07/jaya 07 ja.ass": "56062052824a7cdfc9ff8b7a7ecd3c31c3a89953",
     "main/13 Jaya/08/jaya 08 ja.ass": "469c64bd766a0cf231584d921d514a3d16be8bdc",
     "main/14 Skypiea/01/skypiea 01 ja.ass": "b0d659dbc08ccbc80a574c8dfc28de1088e65209",
-    "main/14 Skypiea/02/skypiea 02 ja.ass": "f0cbff3e2b16b270f552ef79d1a9d852c5a5042c",
-    "main/14 Skypiea/03/skypiea 03 ja.ass": "3aed114699f71b64ed1e6c791dcb81aa1d11f9e1",
-    "main/14 Skypiea/04/skypiea 04 ja.ass": "cda18e92023feda98d5badb5fe3171c356245ca6",
+    "main/14 Skypiea/02/skypiea 02 ja.ass": "bd66e8fe28e088cf19521b9def16fdd4ab8c27e6",
+    "main/14 Skypiea/03/skypiea 03 ja.ass": "d2aecc56f5de0f5b7907dea4ce50c6069375ad03",
+    "main/14 Skypiea/04/skypiea 04 ja.ass": "652c7cb9a5089461b56b1e49cc23182d2287d72a",
     "main/14 Skypiea/05/skypiea 05 ja.ass": "d074c03936f4119736181d4d0950e9e54af9b80b",
     "main/14 Skypiea/06/skypiea 06 ja.ass": "73db2a8f087ada092280652eeda3e14efcc460f7",
     "main/14 Skypiea/07/skypiea 07 ja.ass": "727c4b9d29d53143ab72d95c80512bedd55001f4",
@@ -3624,5 +3624,6 @@
     "main/33 Egghead/22/egghead 22 en dub.ass": "6dbd04a9146ce0ffcc07e057e37ad18e61219f8f",
     "main/33 Egghead/22/egghead 22 en.ass": "c054dffd1e93a430a226149fe4583fc75151673b",
     "main/33 Egghead/22/egghead 22 fr.ass": "147fae002332fb1195f136f1e9e38892168a9e3b",
-    "_converter_version": 2
+    "_converter_version": 2,
+    "main/32 Wano/20/wano 20 de.ass": "87d396085e51761a93ba076ea306bd1436e95169"
 }
