@@ -17,7 +17,7 @@
     "main/00 Cover Stories and Specials/02/The Trials of KobyMeppo fr.ass": "455fa02236054f5eca8bf0633f833ce8e75755ae",
     "main/00 Cover Stories and Specials/02/The Trials of KobyMeppo it.ass": "01711cf11dab3512bd30343613195216527bf9c1",
     "main/00 Cover Stories and Specials/02/The Trials of KobyMeppo ru.ass": "dc0254da3ecfa501f015638eea87d33393814055",
-    "main/00 Cover Stories and Specials/02/The Trials of KobyMeppo tr.ass": "45f01d51b24a3f57a71c0de65f92d1217071009f",
+    "main/00 Cover Stories and Specials/02/The Trials of KobyMeppo tr.ass": "b3fb4b53ca0d192c26ebc516bc376bff6f08241c",
     "main/00 Cover Stories and Specials/03/If You Could Go Anywhere... The Adventures of the Straw Hats ar.ass": "b97f18e979e9781baf3fae6e374414166cbeb3c3",
     "main/00 Cover Stories and Specials/03/If You Could Go Anywhere... The Adventures of the Straw Hats dub es.ass": "2becbb8a5a20e976ba9de81a6967df7cbc8a086e",
     "main/00 Cover Stories and Specials/03/If You Could Go Anywhere... The Adventures of the Straw Hats en.ass": "8596d315a3daddfe2f89ec8b256030d2ae23d4d7",
@@ -2129,8 +2129,8 @@
     "main/14 Skypiea/10/skypiea 10 ja.ass": "290f449a4b374bdc84d5e946243ee46723d749a1",
     "main/14 Skypiea/11/skypiea 11 ja.ass": "54670520ffbe1968f483554cc731eb57779a2b47",
     "main/14 Skypiea/12/skypiea 12 ja.ass": "2072b8d5a2d051159849188e7f719d771d4c524d",
-    "main/16 Water Seven/01/waterseven 01 ja.ass": "b1f5c144ec553a4f5f6c9dc4b0126d15840b7475",
-    "main/16 Water Seven/02/waterseven 02 ja.ass": "a7a0d791b9569ecb16bc4a355e2f3590aad16cdc",
+    "main/16 Water Seven/01/waterseven 01 ja.ass": "b1fe5111c6e113bc926eb81ef7a91e75cbdfef32",
+    "main/16 Water Seven/02/waterseven 02 ja.ass": "d7c1fcaca838e4593dec981d37a38771b54c40c9",
     "main/16 Water Seven/03/waterseven 03 ja.ass": "c203278dd22c8198f41563bfad0b94ff7c2cc59c",
     "main/16 Water Seven/04/waterseven 04 ja.ass": "61e3bb785bd9dddc239f80aa06e99a2637f03472",
     "main/16 Water Seven/05/waterseven 05 ja.ass": "db3592c2d8fcea518371adf5ea3b1b688c8829c8",
@@ -3633,5 +3633,6 @@
     "main/17 Enies Lobby/07/enieslobby 07 tr.ass": "7170cc736dc573d528759fd1b7b9fffaae845745",
     "main/17 Enies Lobby/08/enieslobby 08 tr.ass": "cb8661de0977360d5d195eea8852d11a45e2eb79",
     "main/17 Enies Lobby/09/enieslobby 09 tr.ass": "37a8008641c3cbd048b4d230f0d2cfd33cb170a8",
-    "_converter_version": 2
+    "_converter_version": 2,
+    "main/32 Wano/21/wano 21 de.ass": "08212883fe180974d43f2bdf1e0c52c4ff20945a"
 }
