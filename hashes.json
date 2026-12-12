@@ -3582,7 +3582,7 @@
     "main/26 Fishman Island/02/fmi 02 de.ass": "fb4d779fe520fbd3b30b04924d688bc631b86627",
     "main/26 Fishman Island/02/fmi 02 en cc.ass": "79ba2ad60b9275321435033674e9161034efe84a",
     "main/26 Fishman Island/02/fmi 02 en dub.ass": "374b266bd30c910cde8ce4675809f632e11d2734",
-    "main/26 Fishman Island/02/fmi 02 en.ass": "71afdf4563cd40d03e8a22261fec0f5bf952a896",
+    "main/26 Fishman Island/02/fmi 02 en.ass": "4af61a975e7dd582c2c395f9ae2aa87f57069e42",
     "main/26 Fishman Island/02/fmi 02 es-419.ass": "7051fac9fb53efd25f0592a49cd44bc8648b6308",
     "main/26 Fishman Island/02/fmi 02 fi.ass": "07a51909e66eefffdc539a7e3418e67d6dd10f2d",
     "main/26 Fishman Island/02/fmi 02 fr.ass": "dc842ec2b3fe24b3c831bb00723139800029e98c",
@@ -3634,5 +3634,6 @@
     "main/17 Enies Lobby/08/enieslobby 08 tr.ass": "cb8661de0977360d5d195eea8852d11a45e2eb79",
     "main/17 Enies Lobby/09/enieslobby 09 tr.ass": "37a8008641c3cbd048b4d230f0d2cfd33cb170a8",
     "main/32 Wano/21/wano 21 de.ass": "08212883fe180974d43f2bdf1e0c52c4ff20945a",
-    "_converter_version": 2
+    "_converter_version": 2,
+    "main/32 Wano/22/wano 22 de.ass": "4c345f5d696f2c5f0d22af0c42f67021a400495b"
 }
